@@ -7,7 +7,7 @@
   'use strict';
 
   var REPO_API = 'https://api.github.com/repos/MaryAylla/civicats-site/releases/latest';
-  var PAGE_VERSION = '1.1.0';
+  var PAGE_VERSION = '1.2.0';
 
   /* ---------- Abas dos guias ---------- */
   function setupGuideTabs() {
@@ -96,7 +96,7 @@
 
   /* ---------- Conferência da release no GitHub ---------- */
   function formatSize(bytes) {
-    var mb = bytes / (1024 * 1024);
+    var mb = bytes / 1000000;   // MB decimal, como mostram o GitHub e os navegadores
     return '~' + Math.round(mb) + ' MB';
   }
 

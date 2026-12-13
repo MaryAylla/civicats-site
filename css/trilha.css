@@ -11,7 +11,7 @@ body.page-modulos .places-subtitle {
 }
 .place-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
   margin-bottom: 2.25rem;
 }
@@ -210,3 +210,12 @@ html[data-theme="dark"] .track-btn:hover { background: #382a40; }
 html[data-theme="dark"] .track-btn.is-current { background: #5b4620; color: #fff3cf; }
 html[data-theme="dark"] .track-place { color: #d5b695; }
 html[data-theme="dark"] .track-num, html[data-theme="dark"] .track-dur { color: #d5b695; }
+
+/* Capturas de tela dos locais */
+body.page-modulos .place-card:has(.place-thumb) { padding: 0 0 1.1rem; gap: 0.6rem; }
+body.page-modulos .place-card:has(.place-thumb) > :not(.place-thumb) { margin-inline: 1.1rem; }
+body.page-modulos .place-card:has(.place-thumb) .place-tag { margin-top: 0.2rem; }
+body.page-modulos .place-thumb { height: 230px; border-radius: 8px 8px 0 0; }
+body.page-modulos .place-thumb .minigame-thumb { image-rendering: pixelated; object-position: center 40%; }
+body.page-modulos .place-card:hover .place-thumb .minigame-thumb { transform: scale(1.04); }
+@media (max-width: 640px) { body.page-modulos .place-thumb { height: 190px; } }

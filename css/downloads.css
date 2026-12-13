@@ -282,3 +282,20 @@ body.page-downloads .step-list span { font-size: 0.97rem; line-height: 1.5; colo
 @media (prefers-reduced-motion: reduce) {
   body.page-downloads .dl-card { transition: none; }
 }
+
+/* Novidades da versão anterior (recolhidas) */
+body.page-downloads .older-news { margin-top: 1.25rem; }
+body.page-downloads .older-news summary {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  font-family: var(--px-font);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #fff6e6;
+  background: rgba(0, 0, 0, 0.2);
+  border: 3px solid #d9b18e;
+  border-radius: 6px;
+  cursor: pointer;
+}
+body.page-downloads .older-news summary:focus-visible { outline: 3px solid #ffe38a; outline-offset: 3px; }
+body.page-downloads .older-news[open] summary { margin-bottom: 1rem; }
