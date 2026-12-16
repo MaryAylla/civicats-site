@@ -7,7 +7,7 @@
   'use strict';
 
   var REPO_API = 'https://api.github.com/repos/MaryAylla/civicats-site/releases/latest';
-  var PAGE_VERSION = '1.2.0';
+  var PAGE_VERSION = '1.2.1';
 
   /* ---------- Abas dos guias ---------- */
   function setupGuideTabs() {
